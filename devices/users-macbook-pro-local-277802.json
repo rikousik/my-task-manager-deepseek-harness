@@ -1,7 +1,7 @@
 {
   "version": 2,
   "device": "users-macbook-pro-local-277802",
-  "writtenAt": "2026-11-28T07:21:53.599Z",
+  "writtenAt": "2026-12-02T14:51:33.157Z",
   "projects": [
     {
       "id": "helloshop-ai",
@@ -18,10 +18,10 @@
       "name": "Clarity Index",
       "client": "",
       "stage": "active",
-      "nextAction": "Build the X + LinkedIn news-pull extension that publishes to Clarity Index and auto-posts published links to X and LinkedIn with captioned images.",
-      "context": "Owner: Kousik. Active project. Current build: a browser extension that runs on a schedule, pulls the latest relevant project news from X (Twitter) and LinkedIn, refreshes/publishes those items on the Clarity Index platform, and posts the published links back out to the project's X and LinkedIn accounts with captioned photos. Distribution targets: X and LinkedIn only. Not Meta/Instagram.",
+      "nextAction": "Deploy the referral-code landing page fix that is built locally but not live.",
+      "context": "Owner: Kousik (developer). Client: Iris — team@clarityindex.io; she pays Kousik and is the product owner. Product: life-science investment research platform for investors and family offices — company landscape, 13F/public-markets data, hedge-fund holdings, subscriptions.\n\nCalls reviewed 2026-12-02 from recordings \"Kundupara Road 61\" (2026-11-30, 2:40) and \"Kundupara Road 62\" (2026-12-01, 14:12): full transcript + requirement brief in workspace/transcripts/.\n\nOpen requirements: (1) landing page needs explicit \"Apply for access\" and \"Referral code\" routes — built locally, not deployed; (2) company verification on the landscape view — only active companies, acquisitions stated, using Firecrawl — Iris pushed the PR, Kousik to review; (3) 13F/public-markets section must be public (currently admin-only) and more visual, inside the Market section; (4) hedge-fund holders shown per stock; (5) Calendly \"book a demo\" button on the landing page (link-only first, embed via API later); (6) \"consult with a life-science expert\" request form, then an expert profiles directory; (7) daily automated posting to X and LinkedIn, tagging named companies; (8) marketing content from Iris's consultant pitch, needing a concrete \"expert within X days\" number from her.\n\nCurrent build also includes a browser extension that pulls Clarity Index-relevant news from X and LinkedIn, publishes/refreshes it, and posts captioned links back out. Kousik fixed the automatic outreach agent on 2026-12-01.\n\nWaiting on Iris: the done/in-progress document, Calendly link + team account login, market-research numbers, and the salary transfer due 2026-12-02.",
       "createdAt": "2026-11-24T11:47:50.452Z",
-      "updatedAt": "2026-11-26T06:58:47.968Z"
+      "updatedAt": "2026-12-02T14:50:55.249Z"
     },
     {
       "id": "trendbrobd",
@@ -59,11 +59,18 @@
       "id": "t_5a877f0e",
       "project": "clarity-index",
       "title": "Build a browser extension that polls X and LinkedIn for the latest Clarity Index-relevant news, publishes/refreshes those items on the Clarity Index platform, then posts each published link to the project's X and LinkedIn accounts with a captioned photo.",
-      "status": "next",
+      "status": "doing",
       "estimate": "2-3d",
       "notes": "Pipeline of three stages: (1) periodic news pull from X/Twitter and LinkedIn, (2) publish + refresh on Clarity Index platform, (3) auto-share published link to X and LinkedIn with a captioned image. Sources are X and LinkedIn (not Meta/Instagram). Open inputs: definition of \"relevant\" project news, Clarity Index publish endpoint/API, and API access for posting.",
       "createdAt": "2026-11-26T06:58:47.953Z",
-      "updatedAt": "2026-11-26T06:58:47.953Z"
+      "updatedAt": "2026-12-02T14:51:27.224Z",
+      "log": [
+        {
+          "id": "l_0bfad605",
+          "at": "2026-12-02T14:51:27.224Z",
+          "text": "2026-12-01 call: Kousik logged into X that day and committed to automating daily posting on X and LinkedIn from the next day. New ask from Iris: tag the companies mentioned in LinkedIn posts for visibility."
+        }
+      ]
     },
     {
       "id": "t_7a8ebccf",
@@ -349,6 +356,107 @@
       "notes": "Book read in full (45 pages, 10 chapters + 50 Q&A). Summary/brief given in chat on 2026-11-28. Next: pick hook + write 30s/60s script versions.",
       "createdAt": "2026-11-28T07:21:53.588Z",
       "updatedAt": "2026-11-28T07:21:53.588Z"
+    },
+    {
+      "id": "t_6b67135e",
+      "project": "clarity-index",
+      "title": "Deploy the referral-code landing page fix (Apply for access / Referral code routes) — built locally, not live",
+      "status": "next",
+      "estimate": "30m",
+      "notes": "Promised to Iris on the 2026-12-01 call: \"I'll deploy it so you'll be seeing it right after this call.\" Landing page currently only offers \"Go to dashboard\", which confuses people arriving with a referral code.",
+      "createdAt": "2026-12-02T14:50:55.261Z",
+      "updatedAt": "2026-12-02T14:50:55.261Z"
+    },
+    {
+      "id": "t_684fbbd3",
+      "project": "clarity-index",
+      "title": "Make the 13F / public-markets section public and visual, inside the Market section",
+      "status": "doing",
+      "estimate": "2h",
+      "notes": "Call 2026-12-01. Iris restructured her own 13F work into a PR: the section must sit inside Market/public-markets, be visible to all users (it is admin-only today) and be more visual. Her words: \"it shouldn't just have to be an admin thing.\"",
+      "createdAt": "2026-12-02T14:51:06.318Z",
+      "updatedAt": "2026-12-02T14:51:06.318Z"
+    },
+    {
+      "id": "t_2ba3c09f",
+      "project": "clarity-index",
+      "title": "Review Iris's company-verification PR and report the fixes needed",
+      "status": "doing",
+      "estimate": "1h",
+      "notes": "Iris wrote and pushed the verification PR herself and asked for a review: only active companies should be listed, acquired companies must be labelled, and the landscape view should make clear it is the company list. She thinks it uses Firecrawl for lookups. Report back what needs fixing.",
+      "createdAt": "2026-12-02T14:51:06.327Z",
+      "updatedAt": "2026-12-02T14:51:06.327Z"
+    },
+    {
+      "id": "t_abf31e72",
+      "project": "clarity-index",
+      "title": "Review the five open PRs on Clarity Index, one at a time",
+      "status": "doing",
+      "estimate": "3h",
+      "notes": "Two new PRs from Iris (~2h and ~4h before the 2026-12-01 call: public-markets restructure, referral/landing work) plus three older PRs for different purposes. Review one at a time and give her feedback.",
+      "createdAt": "2026-12-02T14:51:06.336Z",
+      "updatedAt": "2026-12-02T14:51:06.336Z"
+    },
+    {
+      "id": "t_9e2f1270",
+      "project": "clarity-index",
+      "title": "Add a \"book a demo\" Calendly button to the Clarity Index landing page",
+      "status": "waiting",
+      "waitingOn": "Iris — Calendly booking link + team account login",
+      "estimate": "1h",
+      "notes": "Iris created a Calendly account for team@clarityindex.io (free plan) and will send the booking link with availability, plus login details. Phase 1 = a \"book a demo\" button linking out to Calendly; phase 2 (later) = embed the booking UI in the platform via API, which needs research and access to her Calendly account.",
+      "createdAt": "2026-12-02T14:51:14.655Z",
+      "updatedAt": "2026-12-02T14:51:14.655Z"
+    },
+    {
+      "id": "t_d72a7d92",
+      "project": "clarity-index",
+      "title": "Verify and finish the hedge-fund (13F) holders display per stock in public markets",
+      "status": "doing",
+      "estimate": "2h",
+      "notes": "Family offices on the platform want to see which hedge funds hold a stock in the public-markets section (\"this stock is present in these hedge funds\"). Iris believes this was already built but it still looks unchanged, so first verify the code, then finish it beside the current campaign.",
+      "createdAt": "2026-12-02T14:51:14.665Z",
+      "updatedAt": "2026-12-02T14:51:14.665Z"
+    },
+    {
+      "id": "t_db88326f",
+      "project": "clarity-index",
+      "title": "Build the \"consult with a life-science expert\" request form, then an expert profiles directory",
+      "status": "inbox",
+      "estimate": "4h",
+      "notes": "Simple in-platform request form: user says what they need (\"looking for a life-science expert in ...\") and the team sources the expert. Sold as a subscription benefit (\"as part of the network you get access to consultants and we find them for you\"). Next phase: expert profile directory on the platform, and a possible free 30-minute consultant call. Build after the current PR/13F work.",
+      "createdAt": "2026-12-02T14:51:14.675Z",
+      "updatedAt": "2026-12-02T14:51:14.675Z"
+    },
+    {
+      "id": "t_56492f8f",
+      "project": "clarity-index",
+      "title": "Receive the salary transfer from Iris",
+      "status": "waiting",
+      "due": "2026-12-02",
+      "waitingOn": "Iris — salary transfer",
+      "notes": "Iris confirmed on the 2026-12-01 call that she will send the salary the next day (2026-12-02).",
+      "createdAt": "2026-12-02T14:51:27.236Z",
+      "updatedAt": "2026-12-02T14:51:27.236Z"
+    },
+    {
+      "id": "t_b198b4a6",
+      "project": "clarity-index",
+      "title": "Get Iris's done / in-progress document so the code review has scope",
+      "status": "waiting",
+      "waitingOn": "Iris — document",
+      "notes": "She is writing a document (built with Claude Code) covering exactly what is done and what is in progress, and will send it for review. The 2026-11-30 call ends with her sending it; check that it arrived.",
+      "createdAt": "2026-12-02T14:51:27.244Z",
+      "updatedAt": "2026-12-02T14:51:27.244Z"
+    },
+    {
+      "id": "t_84b21878",
+      "project": "clarity-index",
+      "title": "Turn Iris's consultant pitch into marketing content with a concrete \"expert within X days\" claim",
+      "status": "inbox",
+      "notes": "Iris's pitch, which Kousik wants to reuse: Clarity Index as the investor's first research line; consultants only for the deep dive, which saves both time and cost versus hiring an expert for the whole process. Needs one concrete, accurate claim — how fast the team can match an expert — which Iris is researching and sending.",
+      "createdAt": "2026-12-02T14:51:33.157Z",
+      "updatedAt": "2026-12-02T14:51:33.157Z"
     }
   ],
   "ideas": [
