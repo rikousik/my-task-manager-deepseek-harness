@@ -1,7 +1,7 @@
 {
   "version": 2,
   "device": "users-macbook-pro-local-277802",
-  "writtenAt": "2026-12-14T09:20:50.164Z",
+  "writtenAt": "2026-12-14T09:41:00.317Z",
   "projects": [
     {
       "id": "helloshop-ai",
@@ -68,10 +68,10 @@
       "name": "Chuti Resort",
       "client": "",
       "stage": "active",
-      "nextAction": "",
-      "context": "",
+      "nextAction": "Ship the P1 chat-bot fixes before the 20 Dec 2026 review call.",
+      "context": "Client: Chuti Group / Chuti Resort — শমশেরনগর, কমলগঞ্জ, মৌলভীবাজার. Product: AI chat-bot on their Facebook page Messenger (built by HelloShop AI).\n\nPeople: owner-side decision maker (unnamed on the call), Hasan bhai (booking/sales, wants requirements → exact budget → advance → date lock), Arshi apu (monitors the page and inbox, screenshots bad replies to the group). Our side: Kousik + team.\n\nFeedback call 2026-12-14 (~25 min, own recording \"Chuti Group Feedback Meeting.m4a\", transcript in transcripts/out/). Findings: bot gives negative/refusing answers (\"Location, sorry, we don't provide directions\"), asserts \"no branch / no booking office\" about things it simply does not know, never shares the booking number, no booking-conversion flow, thin knowledge base (rooms, packages, meal plans, conference room, branches, directions), English replies to Bangla-speaking guests, no flag/comment in dashboard, no lead notification, human+AI double replies.\n\nAgreed: P1 fixes by 2026-12-20 — safe fallback (\"এই নাম্বারে কল করুন\" instead of \"নাই\"), contact + map in every reply, correct location answers, booking question flow (date/pax/room/meal plan), fuller knowledge base, flag+comment, lead alerts. Policy: never quote the rack rate in chat — move the guest to direct contact. Second feedback call 2026-12-20 decides continuation.\n\nDeliverable made: \"চুটি রিসোর্ট - ফিডব্যাক মিটিং রিপোর্ট.pdf\" (7 pages, Bengali, workspace root); source in work/chuti/report.html.",
       "createdAt": "2026-12-14T09:20:50.164Z",
-      "updatedAt": "2026-12-14T09:20:50.164Z"
+      "updatedAt": "2026-12-14T09:40:51.820Z"
     }
   ],
   "tasks": [
@@ -492,11 +492,29 @@
       "id": "t_830572fd",
       "project": "chuti-resort",
       "title": "Summarize Chuti Group feedback meeting audio into a PDF (problems + improvements)",
-      "status": "doing",
+      "status": "done",
       "estimate": "1h",
       "notes": "Source: ~/Desktop/Chuti Group Feedback Meeting.m4a (25:38, Bangla). Deliverable: single PDF with Chuti Resort problems + needed improvements, written in Bengali.",
       "createdAt": "2026-12-14T09:20:50.163Z",
-      "updatedAt": "2026-12-14T09:20:50.163Z"
+      "updatedAt": "2026-12-14T09:41:00.317Z",
+      "log": [
+        {
+          "id": "l_002646c7",
+          "at": "2026-12-14T09:41:00.317Z",
+          "text": "Soniox দিয়ে ট্রান্সক্রিপ্ট (স্পিকার আলাদা করে), রিপোর্টের ৭ পৃষ্ঠার বাংলা PDF তৈরি ও ডেলিভারি দেওয়া হয়েছে।"
+        }
+      ],
+      "doneAt": "2026-12-14T09:41:00.317Z"
+    },
+    {
+      "id": "t_0c434957",
+      "project": "chuti-resort",
+      "title": "Show the P1 chat-bot fixes on the second Chuti feedback call",
+      "status": "next",
+      "due": "2026-12-20",
+      "notes": "P1 list from the 2026-12-14 feedback meeting: safe fallback instead of \"নাই\", contact + map in every reply, correct location answers, booking question flow, fuller knowledge base, flag/comment, lead alerts.",
+      "createdAt": "2026-12-14T09:40:51.832Z",
+      "updatedAt": "2026-12-14T09:40:51.832Z"
     }
   ],
   "ideas": [
