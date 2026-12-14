@@ -1,7 +1,7 @@
 {
   "version": 2,
   "device": "users-macbook-pro-local-277802",
-  "writtenAt": "2026-12-10T14:19:47.287Z",
+  "writtenAt": "2026-12-14T09:20:50.164Z",
   "projects": [
     {
       "id": "helloshop-ai",
@@ -62,6 +62,16 @@
       "context": "নিজের ফেসবুক পেজের জন্য কনটেন্ট — ক্লায়েন্টের কাজ নয়।\n\nসিরিজ: \"AI কথা — সোজা কথা\" (AI awareness for ছোট ব্যবসায়ী)। পজিশনিং: AI সাপোর্ট স্টাফ, জাদুকর না — যা পারে (দাম/সাইজ/স্টক/ডেলিভারি/অর্ডার, ২৪ ঘণ্টা), যা পারে না (মধু মিশিয়ে পটিয়ে সেলস, ট্রাস্ট, নেগোশিয়েশন)। মূল কথা: প্রোডাক্ট-সার্ভিসে ১০০% কনফিডেন্স না থাকলে কোনো বটই বাঁচাতে পারবে না।\n\nফরম্যাট: ৯:১৬ টকিং হেড + স্ক্রিন রেকর্ডিং, সাবটাইটেল বার্ন। ক্যাডেন্স: সপ্তাহে ২টা (মঙ্গল = বার্তা/সীমা, শুক্র = রোগ/নিয়ম)। CTA সব রিলে এক: \"দিনে কত মেসেজ আসে, কমেন্টে লিখেন\" → DM → ফ্রি পেজ অডিট → চ্যাটবট পিচ।\n\nফাইল: content/ai-awareness-reels/reel-01-script.md (রিল ১, শুটিং রেডি) ও series-plan.md (৪ পিলার, ১৬টা এপিসোড, পোস্টিং অর্ডার)।",
       "createdAt": "2026-12-10T14:19:42.913Z",
       "updatedAt": "2026-12-10T14:19:42.912Z"
+    },
+    {
+      "id": "chuti-resort",
+      "name": "Chuti Resort",
+      "client": "",
+      "stage": "active",
+      "nextAction": "",
+      "context": "",
+      "createdAt": "2026-12-14T09:20:50.164Z",
+      "updatedAt": "2026-12-14T09:20:50.164Z"
     }
   ],
   "tasks": [
@@ -477,6 +487,16 @@
       "notes": "স্ক্রিপ্ট শুটিং-রেডি: content/ai-awareness-reels/reel-01-script.md (৪৮ সেকেন্ড মেইন কাট + ২০ সেকেন্ড শর্ট কাট + ক্যাপশন/হ্যাশট্যাগ)। এক সেটআপে পর্ব ২, ৬, ৮-ও শুট করে ফেললে এক সপ্তাহের কনটেন্ট হয়ে যাবে। সিরিজ প্ল্যান: content/ai-awareness-reels/series-plan.md",
       "createdAt": "2026-12-10T14:19:47.287Z",
       "updatedAt": "2026-12-10T14:19:47.287Z"
+    },
+    {
+      "id": "t_830572fd",
+      "project": "chuti-resort",
+      "title": "Summarize Chuti Group feedback meeting audio into a PDF (problems + improvements)",
+      "status": "doing",
+      "estimate": "1h",
+      "notes": "Source: ~/Desktop/Chuti Group Feedback Meeting.m4a (25:38, Bangla). Deliverable: single PDF with Chuti Resort problems + needed improvements, written in Bengali.",
+      "createdAt": "2026-12-14T09:20:50.163Z",
+      "updatedAt": "2026-12-14T09:20:50.163Z"
     }
   ],
   "ideas": [
